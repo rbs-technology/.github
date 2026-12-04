@@ -1,0 +1,51 @@
+# RBS Technology
+
+**Tecnologia sob medida para transformar negócios.**
+
+Somos uma software house brasileira especializada no desenvolvimento de soluções digitais para empresas. Unimos tecnologia, estratégia e conhecimento de negócios para criar sistemas que simplificam processos, conectam operações e apoiam o crescimento dos nossos clientes.
+
+## Nossas soluções
+
+| Área | Atuação |
+| --- | --- |
+| Desenvolvimento de software | Sistemas corporativos, ERPs, plataformas SaaS e soluções personalizadas |
+| Web e Mobile | Aplicações web, aplicativos móveis, portais, sites institucionais e e-commerce |
+| Integrações e automações | APIs, integrações entre sistemas e automação de processos |
+| Infraestrutura | Hospedagem, servidores, ambientes cloud e gestão de infraestrutura |
+| Sustentação e evolução | Manutenção, suporte técnico e evolução de sistemas |
+| Consultoria tecnológica | Arquitetura, planejamento e gestão de projetos de tecnologia |
+
+## Nosso ecossistema tecnológico
+
+**Back-end**
+
+![Back-end](https://skillicons.dev/icons?i=php,laravel,nodejs,express,dotnet,python,flask)
+
+**Front-end e Mobile**
+
+![Front-end](https://skillicons.dev/icons?i=js,ts,angular,react,nextjs,vue,html,css)
+
+React Native · Capacitor · CodeIgniter (PHP)
+
+**Dados, Cloud e Infraestrutura**
+
+![Infraestrutura](https://skillicons.dev/icons?i=postgres,mysql,aws,linux,nginx,git,github)
+
+## Como trabalhamos
+
+- Entendimento das necessidades e dos objetivos do negócio.
+- Planejamento técnico e desenvolvimento orientado à qualidade.
+- Validação, implantação e acompanhamento das soluções.
+- Sustentação e evolução contínua conforme as necessidades do cliente.
+
+## Vamos construir a próxima solução?
+
+Conheça nossos repositórios públicos e nossa atuação em desenvolvimento de software.
+
+[![GitHub](https://img.shields.io/badge/GitHub-RBS_Technology-181717?style=for-the-badge&logo=github)](https://github.com/rbs-technology) [![Bruno Ramalho](https://img.shields.io/badge/Bruno_Ramalho-Technology_Leadership-0969DA?style=for-the-badge&logo=github)](https://github.com/brunoramalho)
+
+---
+
+### About RBS Technology
+
+We are a Brazilian software development company focused on custom business software, web and mobile applications, SaaS platforms, API integrations, process automation, cloud infrastructure and ongoing software maintenance. We combine technology and business strategy to build solutions that evolve with our clients.
