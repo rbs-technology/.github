@@ -44,6 +44,8 @@ Conheça nossos repositórios públicos e nossa atuação em desenvolvimento de 
 
 [![GitHub](https://img.shields.io/badge/GitHub-RBS_Technology-181717?style=for-the-badge&logo=github)](https://github.com/rbs-technology) [![Bruno Ramalho](https://img.shields.io/badge/Bruno_Ramalho-Technology_Leadership-0969DA?style=for-the-badge&logo=github)](https://github.com/brunoramalho)
 
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585981395090?text=Ol%C3%A1!%20Conheci%20a%20RBS%20Technology%20atrav%C3%A9s%20do%20GitHub%20e%20gostaria%20de%20conversar%20sobre%20uma%20solu%C3%A7%C3%A3o%20tecnol%C3%B3gica%20para%20minha%20empresa.) [![E--mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@rbstechnology.com.br) [![Website](https://img.shields.io/badge/Website-24292E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rbstechnology.com.br)
+
 ---
 
 ### About RBS Technology
